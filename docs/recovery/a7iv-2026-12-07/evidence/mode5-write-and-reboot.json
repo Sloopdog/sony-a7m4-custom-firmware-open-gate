@@ -1,0 +1,31 @@
+{
+  "description": "Selected exact host command receipts; completion is established separately by owner checks.",
+  "commands": [
+    {
+      "utc": "2026-12-07T20:47:53.834905+00:00",
+      "phase": "before",
+      "command": "flash:nflasha2"
+    },
+    {
+      "utc": "2026-12-07T20:47:53.837312+00:00",
+      "phase": "complete",
+      "command": "flash:nflasha2",
+      "info": [
+        "wrote 2 sectors to nflasha2"
+      ],
+      "okay": ""
+    },
+    {
+      "utc": "2026-12-07T20:47:55.528467+00:00",
+      "phase": "before",
+      "command": "reboot"
+    },
+    {
+      "utc": "2026-12-07T20:47:55.528836+00:00",
+      "phase": "complete",
+      "command": "reboot",
+      "info": [],
+      "okay": ""
+    }
+  ]
+}

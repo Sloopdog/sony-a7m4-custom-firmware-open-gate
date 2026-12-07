@@ -1,0 +1,132 @@
+{
+  "schema": "sony-a7iv-recovery-case-v1",
+  "case_date": "2026-12-07",
+  "timezone": "America/New_York",
+  "model": "Sony ILCE-7M4",
+  "final_outcome": {
+    "source": "owner confirmation at2026-12-07T16:43:09-05:00",
+    "body_version": "6.02",
+    "photo_capture": true,
+    "photo_playback": true,
+    "operation_with_cables_disconnected": true,
+    "post_recovery_internal_flash_audit": false,
+    "all_camera_functions_exhaustively_tested": false
+  },
+  "bridge": {
+    "board": "RP2040-Zero",
+    "source_commit": "e85e137fc3b88b7cb26e69faa9f1304184678ff7",
+    "arduino_core": "6.3.0",
+    "frequency_hz": 133000000,
+    "open_drain": true,
+    "uart_tx_defined": false,
+    "debug_port_defined": false,
+    "uf2_sha256": "bbaf872e1a700233bf3b6ab25719ec98c3d745a5e52e23622e91dc1a02a51893",
+    "uf2_bytes": 153088,
+    "flashed": true,
+    "ping_passed": true
+  },
+  "ram_entry": {
+    "payload_bytes": 29900,
+    "payload_sha256": "330ac322bd0e40a7bb4974f69a2667e7d59a25e59c1322339690f30a3ceadbdc",
+    "loader_url": "https://raw.githubusercontent.com/DavidBuchanan314/ILCE-7M4-RE/e85e137fc3b88b7cb26e69faa9f1304184678ff7/scripts/push_payload.py",
+    "loader_sha256": "0e48dacf14ae98f8c72a551cec4f536151edfec12f88c715fd052369ac412b26"
+  },
+  "official_package": {
+    "filename": "BODYDATA.DAT",
+    "version": "6.02",
+    "bytes": 757480856,
+    "sha256": "ad6df47a0a93a46336b9920a0d8891d0c766f8c96fa68ebda8685f6c21621188",
+    "first_card_copy_hash_matched": true,
+    "replacement_card_prepared_by_owner": true,
+    "replacement_card_host_hash_checked": false
+  },
+  "pre_trigger_snapshot": {
+    "partitions": [
+      "nflashaB0",
+      "nflashaB1",
+      "nflasha1",
+      "nflasha2",
+      "nflasha8",
+      "nflasha13"
+    ],
+    "bytes_total": 125763584,
+    "full_emmc_backup": false,
+    "physical_nor_backup": false
+  },
+  "updater": {
+    "initrd_sha256": "d385a2ba5cdf51a6cf80f2de6ec259aa9198c702b144ae70488579b84e6afec2",
+    "matched_pinned_profile": true,
+    "profile_commit": "4f5b5bb97b1be18e7510f9902391b2c1d2f1a1be",
+    "was_modified_before_recovery": true
+  },
+  "mode5_operation": {
+    "written_utc": "2026-12-07T20:47:53.834905Z",
+    "partition": "nflasha2",
+    "changed_bytes": 44,
+    "changed_sector_indices": [
+      133,
+      19013
+    ],
+    "sparse_download_bytes": 1112,
+    "flags_created": [
+      "MODE",
+      "MODE5"
+    ],
+    "prior_dat4": "6.01",
+    "trigger_dat4": "0.00",
+    "full_settings_readback_verified": true,
+    "candidate_sha256": "a4305716f062859740f1662b9085bf59d10d1c90ec5593a03da02a594732fa45",
+    "reboot_ack_utc": "2026-12-07T20:47:55.528836Z",
+    "host_nor_write": false,
+    "host_boot_partition_write": false
+  },
+  "post_reboot_observation": {
+    "black_no_lights_at_six_minutes": true,
+    "black_no_lights_at_ten_minutes": true,
+    "receive_only_uart_bytes": 0,
+    "ram_reentry_error": "TIMEOUT: no '[mira] fastboot ready' within20s",
+    "ram_reentry_uart_bytes": 0,
+    "battery_interruption_deadline_utc": "2026-12-07T21:30:00Z"
+  },
+  "successful_final_sequence": {
+    "source": "owner report by2026-12-07T16:35:04-05:00",
+    "actions": [
+      "after16:30 camera switchedOFF",
+      "SD card replaced",
+      "battery replaced",
+      "update-like access-lamp activity observed",
+      "screen returned showingUSBmassstorage",
+      "USB disconnected; apparent normal operation"
+    ],
+    "single_decisive_change_known": false,
+    "exact_battery_out_duration_known": false,
+    "exact_update_duration_known": false
+  },
+  "cp_comparison_before_recovery": {
+    "official_602": {
+      "bytes": 16236816,
+      "sha256": "7b9b137d696e5972d20db7f9119076172ed8e0730805d7f0b4c31b87689e2c2b",
+      "matches_current_emmc": false,
+      "differing_bytes": 55422
+    },
+    "pretest_custom": {
+      "bytes": 16236816,
+      "sha256": "cebf825e159fbf6974dbbf95a5e987d18b7db8526a98a96130257a2b808ae5da",
+      "matches_current_emmc": false,
+      "differing_bytes": 3888
+    },
+    "failed_diagnostic": {
+      "bytes": 16236816,
+      "sha256": "8c8d27769ff76433c39b865f6d95278b5771d0a5adac73cf94ebfcf208c8a3dc",
+      "matches_current_emmc": true,
+      "differing_bytes": 0
+    },
+    "october_camera_copy": {
+      "bytes": 16236816,
+      "sha256": "7b9b137d696e5972d20db7f9119076172ed8e0730805d7f0b4c31b87689e2c2b",
+      "matches_current_emmc": false,
+      "differing_bytes": 55422
+    }
+  },
+  "scope_note": "Redacted derived summary. Raw personal camera backups, calibration, complete chat transcripts, local paths and device-unique serials are not included."
+}

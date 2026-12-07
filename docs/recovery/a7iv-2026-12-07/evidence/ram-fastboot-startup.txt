@@ -1,0 +1,7 @@
+[cetus] hello uart!
+[mira] cetus payload up
+[mira] mmc init
+[mira] mmc ready
+[mira] usb phy
+[mira] dwc3 core up
+[mira] fastboot ready

@@ -1,0 +1,4 @@
+Post-MODE5 RAM re-entry attempt, December7.
+TIMEOUT: no '[mira] fastboot ready' within20s
+UART bytes received:0
+No new permanent write was issued in this attempt.
