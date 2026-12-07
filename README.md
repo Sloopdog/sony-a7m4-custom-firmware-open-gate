@@ -26,11 +26,26 @@ became the Open Gate page.
 > Read the full [disclaimer and limitation of liability](#disclaimer-and-limitation-of-liability) before downloading.
 > If you don't accept it, don't use anything here.
 
-[Download](#download) · [Install](#install) · [Features and how to use them](#features-and-how-to-use-them) ·
+[Recovery](#recovery-after-a-failed-firmware-update) · [Download](#download) · [Install](#install) · [Features and how to use them](#features-and-how-to-use-them) ·
 [How open gate works](#how-open-gate-works) · [Build it yourself](#build-it-yourself) · [What's in this repo](#whats-in-this-repo) ·
 [Disclaimer](#disclaimer-and-limitation-of-liability)
 
 Erlla's original README: [English](README.en.md) · [中文](README.zh-CN.md)
+
+## Recovery after a failed firmware update
+
+After earlier successful open-gate tests, this camera became unresponsive following a later experimental
+timecode firmware update. On December 7, 2026, the owner confirmed recovery to **Body 6.02**, successful
+photo capture and playback, and normal operation with all recovery cables unplugged.
+
+The case documents RP2040-Zero recovery access, macOS USB troubleshooting, a verified MODE5 SD-update
+trigger, and the final SD-card/battery/power sequence. It records one successful recovery and explains
+what the evidence does and does not establish.
+
+- [Full incident and recovery report](docs/recovery/a7iv-2026-12-07/REPORT.md): what failed, what was tried, and the sequence that succeeded.
+- [Detailed recovery instructions](docs/recovery/a7iv-2026-12-07/RECOVERY-GUIDE.md): equipment, wiring, preparation, checks, and the case procedure.
+- [Process photographs](docs/recovery/a7iv-2026-12-07/PHOTO-LOG.md): captioned cable, breakout-board, and wiring images from the two chats.
+- [Technical evidence and sources](docs/recovery/a7iv-2026-12-07/TECHNICAL-EVIDENCE.md): redacted receipts, hashes, and upstream references.
 
 ## Download
 
