@@ -11,7 +11,7 @@ The first software reboot produced no visible update. After waiting, the owner s
 - [Full incident and recovery report](REPORT.md): previous working state, the failed experiment, symptoms, unsuccessful attempts, the successful sequence, and evidence limits.
 - [Detailed recovery instructions and case procedure](RECOVERY-GUIDE.md): hardware, wiring reference, software preparation, USB troubleshooting, the guarded trigger, and final verification.
 - [Technical evidence and source references](TECHNICAL-EVIDENCE.md): versions, hashes, command receipts, limitations, and upstream attribution.
-- [Very short message for friends](FRIENDS.txt).
+- [Photographs from troubleshooting and recovery preparation](PHOTO-LOG.md): five captioned images from the November and December chats.
 - [Redacted machine-readable recovery summary](evidence/recovery-summary.json).
 
 This is a report of **one recovered ILCE-7M4**, not a promise that every black-screen camera can be recovered this way. It is not a new firmware release or an endorsement of the experimental timecode image. Direct Tentacle-to-camera timecode was never established by this work.
@@ -28,6 +28,8 @@ The report distinguishes host measurements from owner observations. It includes 
 
 ## Publication scope
 
-This folder publishes the requested reports, procedure, short message, and selected redacted evidence. It does not contain complete Sony firmware, personal camera backups, calibration data, a raw private-chat export, or a portable camera-writing toolkit. Obtain official firmware from [Sony](https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7m4/software/00280505). Existing upstream projects are credited in [Technical evidence](TECHNICAL-EVIDENCE.md).
+This folder publishes the requested reports, procedure, photographs, and selected redacted evidence. It does not contain complete Sony firmware, personal camera backups, calibration data, a raw private-chat export, or a portable camera-writing toolkit. Obtain official firmware from [Sony](https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7m4/software/00280505). Existing upstream projects are credited in [Technical evidence](TECHNICAL-EVIDENCE.md).
+
+The photographs cover the available cable and wiring stages. No photographs of the black display, update flashing, or final Body 6.02 screen were supplied; those stages are documented through the owner's reports and the saved host evidence. The photographed wiring diagram is labeled as reference material, not a photograph of the completed circuit.
 
 The documents were prepared with Codex from the owner's two relevant chats, installation records, recovery logs, and final physical checks. They are published at the owner's request under this repository's contribution terms.

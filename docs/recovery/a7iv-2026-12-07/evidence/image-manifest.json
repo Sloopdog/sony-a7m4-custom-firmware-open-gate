@@ -1,0 +1,80 @@
+{
+  "description": "Selected photographs documenting equipment and wiring stages of the recovery case. Submission dates are not verified capture dates.",
+  "timezone": "America/New_York (EST, UTC-05:00 for these dates)",
+  "privacy": "Identifying metadata removed from publication copies; display orientation and standard color profiles retained where present.",
+  "visual_changes": "Full framing preserved; no generated or retouched content.",
+  "files": [
+    {
+      "path": "images/2026-11-25-cable-considered.jpg",
+      "sha256": "d37a881e9167885bf1bdf09038d290de65920908b10f0d1806b5978b0d8f2a87",
+      "bytes": 342112,
+      "width": 1280,
+      "height": 960,
+      "source": "owner-supplied chat attachment",
+      "source_category": "physical equipment photograph",
+      "submission_date": "2026-11-25",
+      "submission_time_est_to_minute": "08:15",
+      "original_format": "JPEG",
+      "preparation": "JPEG metadata removal",
+      "license": "GPL-3.0-only"
+    },
+    {
+      "path": "images/2026-11-29-multi-test-board.jpg",
+      "sha256": "7c6490331eafc46d2bdbe1e7abd6c167db72403c5a40128e12e4550be494ace5",
+      "bytes": 1579430,
+      "width": 3669,
+      "height": 2752,
+      "source": "owner-supplied chat attachment",
+      "source_category": "physical equipment photograph",
+      "submission_date": "2026-11-29",
+      "submission_time_est_to_minute": "13:09",
+      "original_format": "PNG",
+      "preparation": "PNG to JPEG; metadata removal",
+      "license": "GPL-3.0-only"
+    },
+    {
+      "path": "images/2026-12-07-service-contact-wiring.jpg",
+      "sha256": "c592de307644d3c7d25051bf9c0f62d74952501cf067b87d9976a0a8955c995a",
+      "bytes": 1432575,
+      "width": 2880,
+      "height": 3840,
+      "source": "owner-supplied chat attachment",
+      "source_category": "physical equipment photograph",
+      "submission_date": "2026-12-07",
+      "submission_time_est_to_minute": "14:46",
+      "original_format": "JPEG",
+      "preparation": "JPEG metadata removal",
+      "license": "GPL-3.0-only"
+    },
+    {
+      "path": "images/2026-12-07-usb-contact-wiring.jpg",
+      "sha256": "54d06397f3c1f51de110b007fcac079ccd9f22e7ba3d43e5298e1178222af889",
+      "bytes": 265989,
+      "width": 1280,
+      "height": 960,
+      "source": "owner-supplied chat attachment",
+      "source_category": "physical equipment photograph",
+      "submission_date": "2026-12-07",
+      "submission_time_est_to_minute": "14:46",
+      "original_format": "JPEG",
+      "preparation": "JPEG metadata removal",
+      "license": "GPL-3.0-only"
+    },
+    {
+      "path": "images/2026-12-07-wiring-reference-photo.jpg",
+      "sha256": "ad0a86ecc0131c95e610788582afaf09a1914df33ae758ad587fc850f609de8d",
+      "bytes": 2951869,
+      "width": 4032,
+      "height": 3024,
+      "source": "owner-supplied chat attachment",
+      "source_category": "photograph of upstream wiring diagram displayed on a screen",
+      "submission_date": "2026-12-07",
+      "submission_time_est_to_minute": "14:51",
+      "original_format": "HEIC",
+      "preparation": "HEIC to JPEG; metadata removal",
+      "license": "CC-BY-SA-4.0",
+      "artwork_attribution": "DavidBuchanan314/ILCE-7M4-RE, images/multi_pinout.png",
+      "artwork_source": "https://github.com/DavidBuchanan314/ILCE-7M4-RE/blob/e85e137fc3b88b7cb26e69faa9f1304184678ff7/images/multi_pinout.png"
+    }
+  ]
+}

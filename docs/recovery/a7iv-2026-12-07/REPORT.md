@@ -37,6 +37,8 @@ Times below are U.S. Eastern Standard Time (UTC−5). The Mac recorded installer
 
 The November record establishes the sequence and the loss of normal boot. It does not identify which internal update stage completed or which component first failed. The planned post-update input-capture test was never reached. The previous C3 firmware package and the updater backup were preserved, but neither furnished a demonstrated way to recover the unresponsive camera that morning.
 
+The owner also shared a [photograph of a packaged RCA A/V cable](PHOTO-LOG.md#november-25-cable-considered-during-troubleshooting) while investigating connections that morning. That cable was considered during troubleshooting; it was not the final December recovery lead.
+
 ### Codex’s role
 
 The owner asked Codex to develop the direct timecode feature and agreed to test it. Codex designed the diagnostic, judged it ready for a first physical trial, prepared the card and directed the owner to press **Execute**. The technical error in that decision was treating offline startup tests as sufficient to risk a working body without a demonstrated route back. The owner followed the instructions. Nothing in the contemporaneous observations identifies an owner action as the cause of the boot failure.
@@ -47,6 +49,10 @@ Codex also used a 15-minute troubleshooting threshold when advising battery remo
 
 The owner used a multimeter to identify connections on an available cable and breakout board. The measurements alone did not identify all the signals needed for recovery. A read-only audit also distinguished two saved updater images. The earlier image contained an updater and kernel matching Sony 6.02. The later image, captured before the receiver test, contained a modified updater. The November recovery tool’s compatibility list did not recognize those saved updater images. No recovery write or successful boot was recorded that day.
 
+![Owner's green DJ-15P female test board with a cable plug inserted](images/2026-11-29-multi-test-board.jpg)
+
+*Submitted November 29: the owner's breakout/test board during continuity investigation. Its pad labels are not interchangeable with the later male connector's labels. [Photo context](PHOTO-LOG.md#november-29-breakout-board-and-continuity-investigation).*
+
 The owner retained the official Sony 6.02 package and requested recovery that would preserve the body’s calibration. By the end of November, neither normal USB operation nor direct Multi-port timecode reception had been restored or demonstrated. The successful December camera test closed the boot-recovery incident. Direct Tentacle timecode remained unverified.
 
 ## 2. December 7: symptoms and equipment at the start
@@ -56,6 +62,10 @@ At 1:48 p.m., the owner described the body as doing nothing when switched on or 
 The owner had obtained an RP2040-Zero and wired a 15-pin Sony Multi-terminal breakout. Both a USB-C lead for the RP2040 and a separate USB data lead from the Multi breakout were needed at the Mac. The RP2040 handled boot-entry/control signaling; the breakout's data connection carried camera USB traffic. The camera used its own battery.
 
 The owner supplied close-up wiring photographs and reported continuity checks and no shorts. That report was not an independent electrical measurement by the assistant. The build used OPEN_DRAIN signaling, without UART_TX, rather than substituting a historically bundled bridge binary with a different electrical configuration. Pad numbers applied to the pictured/reference breakout, not automatically to every board sold as a Sony 15-pin breakout.
+
+![USB-contact face of the owner's soldered Sony Multi breakout](images/2026-12-07-usb-contact-wiring.jpg)
+
+*Submitted December 7: the USB-contact face of the recovery cable assembly. The [photo log](PHOTO-LOG.md) also shows the opposite service-contact face and the reference diagram the owner used. These photographs do not show every RP2040-side termination or independently verify continuity.*
 
 The camera stayed disconnected during the initial RP2040 programming. Holding BOOT while connecting the RP2040 made the RPI-RP2 drive appear. The exact board was identified as RP2040-Zero; the reviewed build was copied to it, and the board later appeared as a serial bridge. A successful bridge ping proved communication with the RP2040, not with the camera.
 
@@ -164,6 +174,6 @@ That closes the reported boot-failure recovery. It does not establish that every
 
 - [Detailed guide](RECOVERY-GUIDE.md)
 - [Technical evidence, exact hashes and source references](TECHNICAL-EVIDENCE.md)
-- [Short friends message](FRIENDS.txt)
+- [Captioned photographs from the two chats](PHOTO-LOG.md)
 
 The November and December private chats were reviewed for this report. Selected technical receipts are included with personal paths and device identifiers omitted. The report is the requested publishable account; raw chat transcripts, personal camera backups and complete Sony firmware are not published here.

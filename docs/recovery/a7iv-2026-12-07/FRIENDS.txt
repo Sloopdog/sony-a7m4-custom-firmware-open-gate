@@ -1,1 +1,0 @@
-My Sony a7 IV is back! A bad experimental firmware update left it completely unresponsive. I used an RP2040 recovery bridge and Sony’s 6.02 update file. After swapping the SD card and battery, it came back. It now shows 6.02 and takes and plays back photos with all cables unplugged.

@@ -60,6 +60,8 @@ The working arrangement had two independent USB paths to the Mac:
 
 The camera also had a charged genuine Sony battery. It was not powered by applying an RP2040 power pin to a camera signal. The successful camera USB path used the Multi connector breakout and a replacement USB adapter/hub supplied by the owner.
 
+The [photo log](PHOTO-LOG.md) shows the earlier test board and both faces of the owner's soldered Multi connector, with dates and the limits of what each picture establishes.
+
 ### Reference-only contact mapping
 
 The following mapping refers to **the same male Multi breakout and orientation shown in the reviewed reference photograph/diagram**. Connector vendors, opposite viewing directions, and female test boards may use different numbers. It must not be transferred to a different board by number alone. Compare the [upstream Multi pinout](https://github.com/DavidBuchanan314/ILCE-7M4-RE/blob/e85e137fc3b88b7cb26e69faa9f1304184678ff7/images/multi_pinout.png) and [breakout photograph](https://github.com/DavidBuchanan314/ILCE-7M4-RE/blob/e85e137fc3b88b7cb26e69faa9f1304184678ff7/images/multi_breakout.jpg).
@@ -84,6 +86,10 @@ The USB side of that same reference uses a separate cable:
 GPIO numbers are not connector contact numbers. Cable color is not proof of signal identity. USB VBUS belongs on its verified USB contact, not a Multi serial/reset line or an RP2040 GPIO.
 
 Before connecting a camera, identify the actual board orientation and verify each signal end-to-end, isolation between neighboring pads, and absence of power-to-ground shorts with everything unpowered and unplugged. The owner reported checking the wiring and finding no shorts; exact resistance readings were not recorded. The later submitted reference image was a photograph of a diagram, not a new photograph proving every completed wire endpoint.
+
+![Owner-supplied photograph of an on-screen Multi connector and RP2040-Zero wiring reference](images/2026-12-07-wiring-reference-photo.jpg)
+
+*Reference material photographed and submitted by the owner on December 7. This is not a photograph of the finished RP2040 wiring. Use the mapping and orientation checks above; the diagram's wire colors are not measurements. [Image context and attribution](PHOTO-LOG.md#december-7-wiring-reference-photographed-from-a-screen).*
 
 ## 4. Build and verify the RP2040 bridge
 
